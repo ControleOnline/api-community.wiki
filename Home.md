@@ -52,3 +52,9 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Documentação técnica (por categoria)
+
+### Cadastro e acesso público
+
+- [Auto-cadastro (Create Account)](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) — canônico em `api-platform-people`; gateway libera `POST /create-account` e legado `/users/create-account` no `security.yaml`
