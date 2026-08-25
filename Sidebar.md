@@ -4,3 +4,4 @@
 * [Template de submódulo](Template-Home-Submodulo)
 * [Documentação para clientes](https://ajuda.controleonline.com/)
 * [README](README)
+* [Auto-cadastro](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account)

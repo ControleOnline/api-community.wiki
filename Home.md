@@ -1,54 +1,37 @@
-# api-community
+# Home — Documentação api-community
 
-<p align="center">
-  <img src="https://www.controleonline.com/wp-content/uploads/2018/09/logo_cc_sembranco.svg" alt="Controle Online" width="320" />
-</p>
+Ponto de entrada da documentação técnica e de onboarding do repositório `api-community`.
 
-<p align="center">
-  <a href="https://www.controleonline.com/">
-    <img src="https://img.shields.io/badge/Site%20institucional-controleonline.com.br-0B6B3A?style=for-the-badge" alt="Site institucional" />
-  </a>
-  <a href="https://github.com/sponsors/controleonline">
-    <img src="https://img.shields.io/badge/Doa%C3%A7%C3%A3o-GitHub%20Sponsors-FF5E3A?style=for-the-badge" alt="Doação" />
-  </a>
-  <a href="https://github.com/ControleOnline/api-community/wiki">
-    <img src="https://img.shields.io/badge/Api-Home-api%20community-5C4D7D?style=for-the-badge" alt="Api-Home" />
-  </a>
-  <a href="https://github.com/ControleOnline/app-community/wiki">
-    <img src="https://img.shields.io/badge/App-Home-api%20community-2F855A?style=for-the-badge" alt="App-Home" />
-  </a>
-  <a href="https://ajuda.controleonline.com/">
-    <img src="https://img.shields.io/badge/Documenta%C3%A7%C3%A3o%20para%20clientes-ajuda.controleonline.com-2F855A?style=for-the-badge" alt="Documentação para clientes" />
-  </a>
-</p>
+## Índice
 
-## Objetivo
+### Arquitetura e módulos
 
-Home base da wiki tecnica do submodulo `api-community`.
+- [Arquitetura geral (repo)](https://github.com/ControleOnline/api-community/blob/dev/docs/technical/architecture.md) — topologia, stack, inventário de módulos, Kernel, Docker local
+- Módulos sob `modules/controleonline/*` e pacotes `vendor/controleonline/*` (deduplicação no Kernel)
 
-## Acesso rapido
+### CI/CD e automação
 
-| Destino | Link |
-| --- | --- |
-| Repositorio | https://github.com/ControleOnline/api-community |
-| Wiki principal | https://github.com/ControleOnline/api-community/wiki |
-| Wiki complementar | https://github.com/ControleOnline/app-community/wiki |
-| Documentação para clientes | https://ajuda.controleonline.com/ |
-| read.me | https://read.me/ |
-| Linkra | https://linkra.co/ |
+- [CI/CD e automação (repo)](https://github.com/ControleOnline/api-community/blob/dev/docs/technical/ci-automation.md) — workflows, Manager Worker, technical-documenter, deploy
 
-## Padrão
+### Instalação e ambiente local
 
-1. logo institucional
-2. botao de doacao e site
-3. resumo do proposito do submodulo
-4. links para a wiki principal e para a wiki complementar
-5. contratos, integracoes e troubleshooting do proprio modulo
+- Requisitos e `docker-compose` descritos em [Arquitetura → Ambiente local](https://github.com/ControleOnline/api-community/blob/dev/docs/technical/architecture.md#ambiente-local)
+- Nota: imagem `nginx:1.12.1` no compose atual; preferir LTS recente em evolução futura
 
-## Contexto
+### Segurança e qualidade
 
-Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
+- Autenticação/autorização: módulos `users` e `multi-tenancy`
+- Qualidade transversal: [agents-mcp code-quality](https://github.com/ControleOnline/agents-mcp/blob/master/skills/shared/code-quality.md)
+- Fluxo GitHub (Developer → `dev`, DevOps → staging/master): [github-flow](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/github/github-flow.md)
+- Fluxos de smoke da API: [Smoke Test Flows](Smoke-Test-Flows)
 
-## README migrado do repositorio
+### Wiki e agents
 
-- [README](README)
+- [agents-mcp](https://github.com/ControleOnline/agents-mcp) — roles, skills e workers canônicos
+- `AGENTS.md` na raiz do repo — ponte curta para fontes oficiais
+
+### Módulos relacionados (produto)
+
+- Frontends e apps: `ControleOnline/app-community`
+- WhatsApp: `ControleOnline/api-whatsapp`
+- Packages API Platform por domínio: `api-platform-*` na org ControleOnline
