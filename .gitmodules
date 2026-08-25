@@ -1,0 +1,48 @@
+[submodule "modules/accounting"]
+	path = modules/accounting
+	url = https://github.com/ControleOnline/api-platform-accounting.wiki.git
+[submodule "modules/common"]
+	path = modules/common
+	url = https://github.com/ControleOnline/api-platform-common.wiki.git
+[submodule "modules/contract"]
+	path = modules/contract
+	url = https://github.com/ControleOnline/api-platform-contract.wiki.git
+[submodule "modules/ead"]
+	path = modules/ead
+	url = https://github.com/ControleOnline/api-platform-ead.wiki.git
+[submodule "modules/financial"]
+	path = modules/financial
+	url = https://github.com/ControleOnline/api-platform-financial.wiki.git
+[submodule "modules/integration"]
+	path = modules/integration
+	url = https://github.com/ControleOnline/api-platform-integration.wiki.git
+[submodule "modules/logistic"]
+	path = modules/logistic
+	url = https://github.com/ControleOnline/api-platform-logistic.wiki.git
+[submodule "modules/multi-tenancy"]
+	path = modules/multi-tenancy
+	url = https://github.com/ControleOnline/api-platform-multi-tenancy.wiki.git
+[submodule "modules/orders"]
+	path = modules/orders
+	url = https://github.com/ControleOnline/api-platform-orders.wiki.git
+[submodule "modules/people"]
+	path = modules/people
+	url = https://github.com/ControleOnline/api-platform-people.wiki.git
+[submodule "modules/products"]
+	path = modules/products
+	url = https://github.com/ControleOnline/api-platform-products.wiki.git
+[submodule "modules/queue"]
+	path = modules/queue
+	url = https://github.com/ControleOnline/api-platform-queue.wiki.git
+[submodule "modules/report"]
+	path = modules/report
+	url = https://github.com/ControleOnline/api-platform-report.wiki.git
+[submodule "modules/tasks"]
+	path = modules/tasks
+	url = https://github.com/ControleOnline/api-platform-tasks.wiki.git
+[submodule "modules/users"]
+	path = modules/users
+	url = https://github.com/ControleOnline/api-platform-users.wiki.git
+[submodule "modules/websocket-server"]
+	path = modules/websocket-server
+	url = https://github.com/ControleOnline/api-platform-websocket-server.wiki.git
