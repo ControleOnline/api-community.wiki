@@ -23,6 +23,7 @@ Ponto de entrada da documentação técnica e de onboarding do repositório `api
 - Autenticação/autorização: módulos `users` e `multi-tenancy`
 - Qualidade transversal: [agents-mcp code-quality](https://github.com/ControleOnline/agents-mcp/blob/master/skills/shared/code-quality.md)
 - Fluxo GitHub (Developer → `dev`, DevOps → staging/master): [github-flow](https://github.com/ControleOnline/agents-mcp/blob/master/agents/skills/shared/github/github-flow.md)
+- Fluxos de smoke da API: [Smoke Test Flows](Smoke-Test-Flows)
 
 ### Wiki e agents
 
