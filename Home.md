@@ -7,3 +7,5 @@ Entre no grupo **Controle Online - Developers** no WhatsApp (comunidade Controle
 ## Conteúdo
 
 Veja o [README](README) desta wiki.
+
+- [Deploy de staging e dev para hospedagem web (FTP)](Deploy-hospedagem-web)
